@@ -1,5 +1,7 @@
 Version 0.1.0
 
+**WORK IN PROGRESS! Much of this page is currently invalid.**
+
 # Device Protocol
 
 ## Scratch Pad & Ideas
@@ -56,9 +58,6 @@ Bad Examples:
 
   * 12345 (5 Characters long)
   * AF&A (& is not a valid character)
-  * ZZZZ
-
-
 
 #### Address Special Cases
 
@@ -66,7 +65,7 @@ There are a few special case addresses.
 
 **Master Host**: 0000
 
-While a host will have a valid address, 0000 is always the host on a given network.
+While a host may also have a valid address, 0000 is always the host on a given network.
 
 **All Devices**: ****
 
