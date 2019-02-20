@@ -6,17 +6,11 @@ Version 0.1.0
 
 What if we embedded a version of commands into each string?
 
-eg: `<DEST>,<SOURCE>,1,...` would mean version 1 of the command spec. Devices could ignore command version they do not understand, and fall-back to older versions.
-
-What if commands were numbered by the master to allow out of order responses? EG:
-
-`<DEST>,<SOURCE>,ACK,<PREV_CRC?/COMMAND_NUM?>,CRC\n`
-
-Responding to every directed command should result in detection of missed commands. Resending commands will be safe given our state machine nature.
+eg: `1,<DEST>,<SOURCE>,...` would mean version 1 of the command spec. Devices could ignore command version they do not understand, and fall-back to older versions.
 
 ## Timeouts
 
-If a slave goes more than 10 seconds without a command, it shall return to Reset Mode and wait communication from the master.
+~~If a slave goes more than 10 seconds without a command, it shall return to Reset Mode and wait communication from the master.~~
 
 
 
