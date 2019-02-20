@@ -1,3 +1,3 @@
 Welcome to the power-box wiki!
 
-[[Comm Protocol]]
+[[Comm Protocol v1]]
