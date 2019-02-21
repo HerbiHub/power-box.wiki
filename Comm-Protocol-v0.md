@@ -90,6 +90,7 @@ No device should listen to this command. Used as a NOOP or a test.
     * Get/Set/Say/Clear Dimmer Value
     * Get/Set/Say/Clear Ident Channel (Channel switches from 0-100 every 1 second)
     * Get/Set/Say/Clear RTC Value
+    * Get/Set/Say/Clear Sensor Setting
     * Get/Set/Say/Clear Switch Setting
     * Ident (Blink to find)
     * Keep Alive (Do nothing, respond)
